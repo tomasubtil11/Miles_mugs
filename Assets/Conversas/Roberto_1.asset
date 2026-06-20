@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Roberto_1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Roberto
+  retrato: {fileID: -3510852978575195915, guid: 582a218a1fce9e0408e5cde8360f27b0, type: 3}
+  voz: {fileID: 8300000, guid: c51ca58ad5bc2154c93d72eaa6155a8c, type: 3}
+  linhas:
+  - falante: 1
+    texto: Buenas tardes. Is this place open?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: It is.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Excellent. The sign looked friendly, so I trusted it.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Risky strategy.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I live dangerously. I drive a truck through roundabouts.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: First time here?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: First time stopping. I'm Roberto.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Roberto.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: "R\xF3bert\xF3."
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: "R\xF3bert\xF3?"
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Better. The name needs rhythm.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I'll practice.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: And you are the new owner?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Millie. Former city person, current countryside experiment.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Ah. So we are both travelers.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: You on purpose. Me emotionally.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: I'm still getting used to it.
+      resposta:
+      - falante: 0
+        texto: I'm still getting used to it.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: The countryside is patient. People are less patient, but the fields
+          are kind.
+        expressao: {fileID: 0}
+    - textoOpcao: I needed a change.
+      resposta:
+      - falante: 0
+        texto: I needed a change.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Big changes are like bad roads. You complain, but they still take
+          you somewhere.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: That was unexpectedly wise.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I have many talents. Most are useless at toll booths.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

@@ -1,0 +1,453 @@
+fileFormatVersion: 2
+guid: 4f9fc430f706cb847b685fbd15faad0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2098368539392993683
+    second: mesas_0
+  - first:
+      213: 1251446437606983103
+    second: mesas_1
+  - first:
+      213: -8628909979456989079
+    second: mesas_2
+  - first:
+      213: -1294705766071533981
+    second: mesas_3
+  - first:
+      213: 5068730728378472580
+    second: mesas_4
+  - first:
+      213: -5030937326237383325
+    second: mesas_5
+  - first:
+      213: 9015054555069380325
+    second: mesas_6
+  - first:
+      213: -5417835868082049624
+    second: mesas_7
+  - first:
+      213: 4988677572280516911
+    second: mesas_8
+  - first:
+      213: -1771165307415047235
+    second: mesas_9
+  - first:
+      213: -4457009240096381525
+    second: mesas_10
+  - first:
+      213: -2132459988169687213
+    second: mesas_11
+  - first:
+      213: -4359819100613703840
+    second: mesas_12
+  - first:
+      213: 8221668158871639294
+    second: mesas_13
+  - first:
+      213: 3674136038928116016
+    second: mesas_14
+  - first:
+      213: -4574918266803484498
+    second: mesas_15
+  - first:
+      213: 6950736402162895162
+    second: mesas_16
+  - first:
+      213: -2333570409900395373
+    second: mesas_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mesas_0
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1105
+        width: 595
+        height: 345
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6610a95ee811e2e0800000000000000
+      internalID: -2098368539392993683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_1
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1060
+        width: 540
+        height: 435
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb50ef097e70e5110800000000000000
+      internalID: 1251446437606983103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_2
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 1075
+        width: 561
+        height: 425
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96894a37714ff3880800000000000000
+      internalID: -8628909979456989079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_9
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 729
+        width: 297
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3d705798e8b67e0800000000000000
+      internalID: -1771165307415047235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_10
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 664
+        width: 172
+        height: 277
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5eb6bd5b58522c0800000000000000
+      internalID: -4457009240096381525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_11
+      rect:
+        serializedVersion: 2
+        x: 2254
+        y: 649
+        width: 232
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f796360faf762e0800000000000000
+      internalID: -2132459988169687213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_12
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 359
+        width: 122
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06705f690afce73c0800000000000000
+      internalID: -4359819100613703840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_13
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 364
+        width: 122
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef41fa651ab391270800000000000000
+      internalID: 8221668158871639294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_14
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 349
+        width: 157
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03965c0d2472df230800000000000000
+      internalID: 3674136038928116016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_15
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 349
+        width: 157
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea88bb64310a280c0800000000000000
+      internalID: -4574918266803484498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_16
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 339
+        width: 142
+        height: 277
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39cb426ee9f57060800000000000000
+      internalID: 6950736402162895162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesas_17
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 349
+        width: 142
+        height: 277
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3943683731e7d9fd0800000000000000
+      internalID: -2333570409900395373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6c601ff4459849343baf74fe83d3b224
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mesas_0: -2098368539392993683
+      mesas_1: 1251446437606983103
+      mesas_10: -4457009240096381525
+      mesas_11: -2132459988169687213
+      mesas_12: -4359819100613703840
+      mesas_13: 8221668158871639294
+      mesas_14: 3674136038928116016
+      mesas_15: -4574918266803484498
+      mesas_16: 6950736402162895162
+      mesas_17: -2333570409900395373
+      mesas_2: -8628909979456989079
+      mesas_3: -1294705766071533981
+      mesas_4: 5068730728378472580
+      mesas_5: -5030937326237383325
+      mesas_6: 9015054555069380325
+      mesas_7: -5417835868082049624
+      mesas_8: 4988677572280516911
+      mesas_9: -1771165307415047235
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Cherrie_3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Cherrie
+  retrato: {fileID: 2219742474456747154, guid: 6c929713b922837478018e70cf22beec, type: 3}
+  voz: {fileID: 8300000, guid: 05533b11f5cfb504ca5d566529e70590, type: 3}
+  linhas:
+  - falante: 1
+    texto: "The caf\xE9 feels different now."
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Different good or different bad?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Different alive.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That's good, I think.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: It is. Before, this road felt like it was holding its breath.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That's a lot of pressure.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Sorry.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: No, I get it. I wanted a new life, but I didn't know this place already
+      had one.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: And now you're part of it.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That still sounds strange.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Most true things do at first.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: I'm glad you're across the road.
+      resposta:
+      - falante: 0
+        texto: I'm glad you're across the road.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Me too. It makes friendship very convenient.
+        expressao: {fileID: 0}
+    - textoOpcao: You made this easier.
+      resposta:
+      - falante: 0
+        texto: You made this easier.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Then I'm really glad.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: That was dangerously sincere.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I know. I'll recover.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

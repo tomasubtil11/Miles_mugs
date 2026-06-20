@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Alien_2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Alien
+  retrato: {fileID: 2153631091786274349, guid: e4995b4d8f412a24fa0e65eb2b479af9, type: 3}
+  voz: {fileID: 8300000, guid: 4635da6b6e6d8854a837633ccd7942e9, type: 3}
+  linhas:
+  - falante: 1
+    texto: Millie, I require help with casual conversation.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: This should be good.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I tried speaking to Arnold.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: And?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I told him a funny story.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: What story?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: The one where I accidentally entered a shed, panicked, and pretended to
+      be a rake.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: You pretended to be a rake?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Poorly. Arnold said, "That rake has terrible posture."
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That sounds like Arnold.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Was the story too strange?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: A little.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Hm. I also had one about a pigeon stealing my dignity.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: How did a pigeon steal your dignity?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Slowly.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Maybe don't lead with that one either.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: Try telling a simpler story.
+      resposta:
+      - falante: 0
+        texto: Try telling a simpler story.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Like what?
+        expressao: {fileID: 0}
+      - falante: 0
+        texto: Something normal. Weather, food, town gossip.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: I once saw a cloud shaped like guilt.
+        expressao: {fileID: 0}
+      - falante: 0
+        texto: Close enough.
+        expressao: {fileID: 0}
+    - textoOpcao: Ask people questions instead.
+      resposta:
+      - falante: 0
+        texto: Ask people questions instead.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: So I should not tell them about the rake?
+        expressao: {fileID: 0}
+      - falante: 0
+        texto: Not immediately.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Human timing is cruel.
+        expressao: {fileID: 0}
+    - textoOpcao: Honestly, keep the pigeon story.
+      resposta:
+      - falante: 0
+        texto: Honestly, keep the pigeon story.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: You liked it?
+        expressao: {fileID: 0}
+      - falante: 0
+        texto: I'm curious against my will.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Excellent. The pigeon remains useful.
+        expressao: {fileID: 0}
+  - falante: 1
+    texto: So normal humans do not always share strange personal events?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: They do. They just usually wait until friendship happens first.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: How do I know friendship has happened?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: If someone hears the rake story and still talks to you.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Then Arnold and I are close.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I would not go that far.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

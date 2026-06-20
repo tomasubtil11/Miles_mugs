@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Alien_1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Alien
+  retrato: {fileID: 2153631091786274349, guid: e4995b4d8f412a24fa0e65eb2b479af9, type: 3}
+  voz: {fileID: 8300000, guid: 4635da6b6e6d8854a837633ccd7942e9, type: 3}
+  linhas:
+  - falante: 1
+    texto: Hello. I am having a normal day.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That's an unusual way to start a conversation.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Thank you. I practiced sounding relaxed.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Did it work?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I believe so. My shoulders are positioned casually.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Good for them.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Are you also a local human?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Not exactly. I moved here from the city.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Ah. A relocation story. I have one too.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: You do?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Yes. Once, I moved from one room to another because a chair was watching
+      me.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: The chair was watching you?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Emotionally.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Right.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Is that a normal story?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: Almost. Maybe leave out the chair.
+      resposta:
+      - falante: 0
+        texto: Almost. Maybe leave out the chair.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Understood. The chair will be removed from the narrative.
+        expressao: {fileID: 0}
+      - falante: 0
+        texto: Great.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Suspicious object excluded.
+        expressao: {fileID: 0}
+    - textoOpcao: Honestly, I've heard worse.
+      resposta:
+      - falante: 0
+        texto: Honestly, I've heard worse.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Comforting. Human lives are more chaotic than expected.
+        expressao: {fileID: 0}
+  - falante: 1
+    texto: I am also adapting to this countryside.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Same.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Good. We can both pretend to understand grass.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I don't think anyone understands grass.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Excellent. Then I am blending in.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 1ca6b4ced64267b42ac3450d34b71a83
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 927593542422074597
+    second: massa_panqueca_parte1_0
+  - first:
+      213: -1011835285551888108
+    second: massa_panqueca_parte1_1
+  - first:
+      213: 1151945678085922275
+    second: massa_panqueca_parte1_2
+  - first:
+      213: -1870219317036863302
+    second: massa_panqueca_parte1_3
+  - first:
+      213: 5096101923630402855
+    second: massa_panqueca_parte1_4
+  - first:
+      213: -1922988274098870571
+    second: massa_panqueca_parte1_5
+  - first:
+      213: 3499806360457640288
+    second: massa_panqueca_parte1_6
+  - first:
+      213: -983958637940624921
+    second: massa_panqueca_parte1_7
+  - first:
+      213: 7560475156971696533
+    second: massa_panqueca_parte1_8
+  - first:
+      213: -357048540594915780
+    second: massa_panqueca_parte1_9
+  - first:
+      213: -7924338871028945919
+    second: massa_panqueca_parte1_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_0
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 701
+        width: 458
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4930889697fdc00800000000000000
+      internalID: 927593542422074597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_1
+      rect:
+        serializedVersion: 2
+        x: 2768
+        y: 701
+        width: 458
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41949713b2d35f1f0800000000000000
+      internalID: -1011835285551888108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_2
+      rect:
+        serializedVersion: 2
+        x: 4688
+        y: 698
+        width: 458
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed9bdead788cff00800000000000000
+      internalID: 1151945678085922275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_3
+      rect:
+        serializedVersion: 2
+        x: 6608
+        y: 671
+        width: 458
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0b1f3a075ab06e0800000000000000
+      internalID: -1870219317036863302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_4
+      rect:
+        serializedVersion: 2
+        x: 8528
+        y: 650
+        width: 458
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72dcc2103bdf8b640800000000000000
+      internalID: 5096101923630402855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_5
+      rect:
+        serializedVersion: 2
+        x: 10448
+        y: 623
+        width: 458
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d668176a5c2055e0800000000000000
+      internalID: -1922988274098870571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_6
+      rect:
+        serializedVersion: 2
+        x: 12368
+        y: 587
+        width: 458
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069fab1975fc19030800000000000000
+      internalID: 3499806360457640288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_7
+      rect:
+        serializedVersion: 2
+        x: 14288
+        y: 542
+        width: 458
+        height: 527
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e13fdff4d64852f0800000000000000
+      internalID: -983958637940624921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_8
+      rect:
+        serializedVersion: 2
+        x: 16208
+        y: 515
+        width: 458
+        height: 554
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591b67029143ce860800000000000000
+      internalID: 7560475156971696533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_9
+      rect:
+        serializedVersion: 2
+        x: 18122
+        y: 497
+        width: 464
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36b44a7e328b0bf0800000000000000
+      internalID: -357048540594915780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: massa_panqueca_parte1_10
+      rect:
+        serializedVersion: 2
+        x: 20021
+        y: 473
+        width: 485
+        height: 596
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cef7028c7170290800000000000000
+      internalID: -7924338871028945919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      massa_panqueca_parte1_0: 927593542422074597
+      massa_panqueca_parte1_1: -1011835285551888108
+      massa_panqueca_parte1_10: -7924338871028945919
+      massa_panqueca_parte1_2: 1151945678085922275
+      massa_panqueca_parte1_3: -1870219317036863302
+      massa_panqueca_parte1_4: 5096101923630402855
+      massa_panqueca_parte1_5: -1922988274098870571
+      massa_panqueca_parte1_6: 3499806360457640288
+      massa_panqueca_parte1_7: -983958637940624921
+      massa_panqueca_parte1_8: 7560475156971696533
+      massa_panqueca_parte1_9: -357048540594915780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

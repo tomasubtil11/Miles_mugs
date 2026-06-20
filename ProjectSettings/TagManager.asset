@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Maquina
+  - NPC
+  - Chao
+  - Paredes
+  - Mobilia
+  - Frente
+  - Lugar
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Chao
+    uniqueID: 3226927741
+    locked: 0
+  - name: Paredes
+    uniqueID: 3657145183
+    locked: 0
+  - name: Mobilia
+    uniqueID: 1929109049
+    locked: 0
+  - name: Personagens
+    uniqueID: 3604050749
+    locked: 0
+  - name: Frente
+    uniqueID: 1818346275
+    locked: 0
+  m_RenderingLayers:
+  - Default

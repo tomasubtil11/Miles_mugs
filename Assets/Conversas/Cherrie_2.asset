@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Cherrie_2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Cherrie
+  retrato: {fileID: 2219742474456747154, guid: 6c929713b922837478018e70cf22beec, type: 3}
+  voz: {fileID: 8300000, guid: 05533b11f5cfb504ca5d566529e70590, type: 3}
+  linhas:
+  - falante: 1
+    texto: How are you settling in?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Honestly? Slowly.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Slowly is allowed.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: The city was loud, but predictable. Here everything is quiet, but somehow
+      everyone knows everything.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: That is the countryside's special talent.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I don't know if I belong here yet.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Belonging takes time. Like plants.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Did you just compare me to a plant?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Lovingly.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Then fine.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Some plants panic when moved too.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Plants panic?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: In their own leafy way.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: So I just need time?
+      resposta:
+      - falante: 0
+        texto: So I just need time?
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Time, patience, and maybe fewer expectations.
+        expressao: {fileID: 0}
+    - textoOpcao: And water?
+      resposta:
+      - falante: 0
+        texto: And water?
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Definitely water. You city people forget basic survival sometimes.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: You're very comforting.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Thank you. I weaponize softness.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Arnold_2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Arnold
+  retrato: {fileID: 6928878333562522052, guid: 25fd0e92f3b9a56489abe8f7d66049c6, type: 3}
+  voz: {fileID: 8300000, guid: fc600d3de70cdfd40840f5b834c675c6, type: 3}
+  linhas:
+  - falante: 1
+    texto: You changed the place.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Is that a crime?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Depends on the curtains.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: The old ones were falling apart.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: They had character.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: They had dust.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Same thing, after a certain age.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I'm trying to make it feel alive again. Not erase what it was.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Hm.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That "hm" had layers.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: This place used to be loud. People talking, chairs scraping, your uncles
+      arguing in the kitchen.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Sounds chaotic.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: It was. But good chaotic.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: I want that back.
+      resposta:
+      - falante: 0
+        texto: I want that back.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Then don't force it. Let people return slowly.
+        expressao: {fileID: 0}
+    - textoOpcao: I'm still figuring out what this place should become.
+      resposta:
+      - falante: 0
+        texto: I'm still figuring out what this place should become.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Better than pretending you already know.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: You give advice like you're allergic to kindness.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Kindness makes people expect smiles.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Tragic.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 6b3105d3585feec4eb7ca4612bddb057
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4080775585504792909
+    second: lojacenas_0
+  - first:
+      213: 2809867698354368102
+    second: lojacenas_1
+  - first:
+      213: 9134058991791304195
+    second: lojacenas_2
+  - first:
+      213: 6053515842990441621
+    second: lojacenas_3
+  - first:
+      213: 6135955990241690790
+    second: lojacenas_4
+  - first:
+      213: 8711995195126136881
+    second: lojacenas_5
+  - first:
+      213: 7734563446638539155
+    second: lojacenas_6
+  - first:
+      213: 5354796270996652562
+    second: lojacenas_7
+  - first:
+      213: -6636232530487806142
+    second: lojacenas_8
+  - first:
+      213: 3337179662527038037
+    second: lojacenas_9
+  - first:
+      213: 8916180810517229890
+    second: lojacenas_10
+  - first:
+      213: 885855311480904041
+    second: lojacenas_11
+  - first:
+      213: 5579196674561355171
+    second: lojacenas_12
+  - first:
+      213: -8283060103692772601
+    second: lojacenas_13
+  - first:
+      213: 893747392626445975
+    second: lojacenas_14
+  - first:
+      213: -6175757815890019706
+    second: lojacenas_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lojacenas_0
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1184
+        width: 453
+        height: 453
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be66e1d93c2e57c0800000000000000
+      internalID: -4080775585504792909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_1
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1248
+        width: 394
+        height: 393
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ea14ac8c7aef620800000000000000
+      internalID: 2809867698354368102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_2
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1248
+        width: 393
+        height: 393
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30eee2b3242b2ce70800000000000000
+      internalID: 9134058991791304195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesa_simples
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 1298
+        width: 353
+        height: 318
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59405a71698620450800000000000000
+      internalID: 6053515842990441621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesa_verde
+      rect:
+        serializedVersion: 2
+        x: 2234
+        y: 1313
+        width: 373
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a449c3a67b472550800000000000000
+      internalID: 6135955990241690790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mesa_vermelha
+      rect:
+        serializedVersion: 2
+        x: 2698
+        y: 1329
+        width: 373
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130476ac87937e870800000000000000
+      internalID: 8711995195126136881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 998
+        width: 223
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3917c99a970b65b60800000000000000
+      internalID: 7734563446638539155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_7
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 779
+        width: 384
+        height: 403
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212875966de005a40800000000000000
+      internalID: 5354796270996652562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_8
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 779
+        width: 383
+        height: 403
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247f16d7cad57e3a0800000000000000
+      internalID: -6636232530487806142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_9
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 823
+        width: 394
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5520590d83b005e20800000000000000
+      internalID: 3337179662527038037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_10
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 779
+        width: 219
+        height: 333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241b80c0533acbb70800000000000000
+      internalID: 8916180810517229890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_11
+      rect:
+        serializedVersion: 2
+        x: 2698
+        y: 834
+        width: 179
+        height: 298
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969563b56b03b4c00800000000000000
+      internalID: 885855311480904041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_12
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 804
+        width: 178
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad254fc0d94d6d40800000000000000
+      internalID: 5579196674561355171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_13
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 684
+        width: 518
+        height: 268
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b9e22a8b8ac0d80800000000000000
+      internalID: -8283060103692772601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_14
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 284
+        width: 394
+        height: 428
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e4e60b48a376c00800000000000000
+      internalID: 893747392626445975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lojacenas_15
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 284
+        width: 393
+        height: 428
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a780dacfc4b4aa0800000000000000
+      internalID: -6175757815890019706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a8ca6f9a20313074897dedec7c4413ff
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      lojacenas_0: -4080775585504792909
+      lojacenas_1: 2809867698354368102
+      lojacenas_10: 8916180810517229890
+      lojacenas_11: 885855311480904041
+      lojacenas_12: 5579196674561355171
+      lojacenas_13: -8283060103692772601
+      lojacenas_14: 893747392626445975
+      lojacenas_15: -6175757815890019706
+      lojacenas_2: 9134058991791304195
+      lojacenas_6: 7734563446638539155
+      lojacenas_7: 5354796270996652562
+      lojacenas_8: -6636232530487806142
+      lojacenas_9: 3337179662527038037
+      mesa_simples: 6053515842990441621
+      mesa_verde: 6135955990241690790
+      mesa_vermelha: 8711995195126136881
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

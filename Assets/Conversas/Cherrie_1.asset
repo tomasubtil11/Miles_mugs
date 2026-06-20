@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Cherrie_1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Cherrie
+  retrato: {fileID: 2219742474456747154, guid: 6c929713b922837478018e70cf22beec, type: 3}
+  voz: {fileID: 8300000, guid: 05533b11f5cfb504ca5d566529e70590, type: 3}
+  linhas:
+  - falante: 1
+    texto: Hi. You're Millie, right?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I am. Should I be worried?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: No. Small towns just learn names quickly.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That is both sweet and terrifying.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I'm Cherrie. I run the flower shop across the road.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Oh, you're Cherrie.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Good "oh" or bad "oh"?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Curious "oh".
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I'll accept that.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I'm still learning everyone.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: You came from the city, didn't you?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Is it that obvious?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: You looked surprised when someone waved at you from across the street.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: In the city, that usually means danger or flyers.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: People here are very friendly.
+      resposta:
+      - falante: 0
+        texto: People here are very friendly.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: We try. Sometimes aggressively.
+        expressao: {fileID: 0}
+    - textoOpcao: I'm not used to being noticed.
+      resposta:
+      - falante: 0
+        texto: I'm not used to being noticed.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: It can feel strange. But it can also feel like being held.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: That's a nice way to put it.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I'm a florist. Making things sound gentle is half my job.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: a099dccc325879740a74dad84d146f8e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4498640442976211246
+    second: natas_mocha-Sheet_0
+  - first:
+      213: 9189084080865467583
+    second: natas_mocha-Sheet_1
+  - first:
+      213: 8889760558400220257
+    second: natas_mocha-Sheet_2
+  - first:
+      213: -370829467279856977
+    second: natas_mocha-Sheet_3
+  - first:
+      213: 8426592051602410074
+    second: natas_mocha-Sheet_4
+  - first:
+      213: 8454568384224178929
+    second: natas_mocha-Sheet_5
+  - first:
+      213: 9010983071879589854
+    second: natas_mocha-Sheet_6
+  - first:
+      213: 8059994346943092332
+    second: natas_mocha-Sheet_7
+  - first:
+      213: 886314816298953953
+    second: natas_mocha-Sheet_8
+  - first:
+      213: -7946307154304667859
+    second: natas_mocha-Sheet_9
+  - first:
+      213: 4628039047517913490
+    second: natas_mocha-Sheet_10
+  - first:
+      213: -6986995777748562205
+    second: natas_mocha-Sheet_11
+  - first:
+      213: 2772087701182793798
+    second: natas_mocha-Sheet_12
+  - first:
+      213: 4492543339780915228
+    second: natas_mocha-Sheet_13
+  - first:
+      213: -528477509144895551
+    second: natas_mocha-Sheet_14
+  - first:
+      213: 9139075462287608504
+    second: natas_mocha-Sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 137
+        width: 1103
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e219dc7e5a16e6e30800000000000000
+      internalID: 4498640442976211246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 2492
+        y: 137
+        width: 1103
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcde23294f268f70800000000000000
+      internalID: 9189084080865467583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c29bdb026ce5b70800000000000000
+      internalID: 8889760558400220257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 6335
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa6982709c8adaf0800000000000000
+      internalID: -370829467279856977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 8255
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a44ee23d441f470800000000000000
+      internalID: 8426592051602410074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 10175
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f23ee6b629a45570800000000000000
+      internalID: 8454568384224178929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 12095
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfe0749c517d0d70800000000000000
+      internalID: 9010983071879589854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 14015
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c661335a72adadf60800000000000000
+      internalID: 8059994346943092332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 15935
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec2aa821a2dc4c00800000000000000
+      internalID: 886314816298953953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 17855
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f66879ebb09b190800000000000000
+      internalID: -7946307154304667859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 19775
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29141f94ef81a3040800000000000000
+      internalID: 4628039047517913490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 21695
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee842cdb54390f90800000000000000
+      internalID: -6986995777748562205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 23615
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648ca3bb31f687620800000000000000
+      internalID: 2772087701182793798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 25535
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1040b17d58b85e30800000000000000
+      internalID: 4492543339780915228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 27455
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf92a361887aa8f0800000000000000
+      internalID: -528477509144895551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: natas_mocha-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 29375
+        y: 137
+        width: 1100
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba442946b484de70800000000000000
+      internalID: 9139075462287608504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      natas_mocha-Sheet_0: 4498640442976211246
+      natas_mocha-Sheet_1: 9189084080865467583
+      natas_mocha-Sheet_10: 4628039047517913490
+      natas_mocha-Sheet_11: -6986995777748562205
+      natas_mocha-Sheet_12: 2772087701182793798
+      natas_mocha-Sheet_13: 4492543339780915228
+      natas_mocha-Sheet_14: -528477509144895551
+      natas_mocha-Sheet_15: 9139075462287608504
+      natas_mocha-Sheet_2: 8889760558400220257
+      natas_mocha-Sheet_3: -370829467279856977
+      natas_mocha-Sheet_4: 8426592051602410074
+      natas_mocha-Sheet_5: 8454568384224178929
+      natas_mocha-Sheet_6: 9010983071879589854
+      natas_mocha-Sheet_7: 8059994346943092332
+      natas_mocha-Sheet_8: 886314816298953953
+      natas_mocha-Sheet_9: -7946307154304667859
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

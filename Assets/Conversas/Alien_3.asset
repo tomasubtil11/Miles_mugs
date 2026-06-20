@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Alien_3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Alien
+  retrato: {fileID: 2153631091786274349, guid: e4995b4d8f412a24fa0e65eb2b479af9, type: 3}
+  voz: {fileID: 8300000, guid: 4635da6b6e6d8854a837633ccd7942e9, type: 3}
+  linhas:
+  - falante: 1
+    texto: Millie, I have improved.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That sounds dangerous.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Today I spoke to Cherrie for seven minutes and did not mention chairs,
+      rakes, or pigeons.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Impressive.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I only told her about the time I got trapped inside a coat.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: How?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: The sleeves betrayed me.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Naturally.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: She laughed. Is laughter good?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Usually.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Then I may be becoming normal.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Let's not rush.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I also tried to give Roberto advice.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: About what?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: His truck. I told him vehicles respond well to praise.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: And?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: He patted the steering wheel and said, "She does her best."
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That actually sounds useful.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I was shocked too.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: Maybe your weirdness helps people.
+      resposta:
+      - falante: 0
+        texto: Maybe your weirdness helps people.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: That is unexpected.
+        expressao: {fileID: 0}
+      - falante: 0
+        texto: Most good things are.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: I will write that down in my normal human notebook.
+        expressao: {fileID: 0}
+    - textoOpcao: You're still terrible at being normal.
+      resposta:
+      - falante: 0
+        texto: You're still terrible at being normal.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: But better?
+        expressao: {fileID: 0}
+      - falante: 0
+        texto: Slightly.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Progress. Horrible, but welcome.
+        expressao: {fileID: 0}
+    - textoOpcao: Maybe normal is overrated.
+      resposta:
+      - falante: 0
+        texto: Maybe normal is overrated.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: That would explain why no one here is good at it.
+        expressao: {fileID: 0}
+      - falante: 0
+        texto: Exactly.
+        expressao: {fileID: 0}
+  - falante: 1
+    texto: I thought humans wanted everyone to act the same.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Some do.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: But not here?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Here we have Arnold, Roberto, Cherrie, and you. So clearly not.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Then perhaps I do not need to be completely normal.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Please don't be.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Good. Because I still have the pigeon story.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I knew it wasn't over.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: It never is. The pigeon remembers me.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

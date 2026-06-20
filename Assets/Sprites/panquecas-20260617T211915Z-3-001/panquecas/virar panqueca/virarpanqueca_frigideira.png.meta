@@ -1,0 +1,475 @@
+fileFormatVersion: 2
+guid: 0d7450b5e64e870438f6d31268f3e23f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5336083473839925326
+    second: virarpanqueca_frigideira_0
+  - first:
+      213: -7781413126406254388
+    second: virarpanqueca_frigideira_1
+  - first:
+      213: 7354364818474437509
+    second: virarpanqueca_frigideira_2
+  - first:
+      213: -812245634132808366
+    second: virarpanqueca_frigideira_3
+  - first:
+      213: -6040068682648332145
+    second: virarpanqueca_frigideira_4
+  - first:
+      213: 428517152028809029
+    second: virarpanqueca_frigideira_5
+  - first:
+      213: 1742617140983165056
+    second: virarpanqueca_frigideira_6
+  - first:
+      213: 2697826850802229895
+    second: virarpanqueca_frigideira_7
+  - first:
+      213: 3495903855756504420
+    second: virarpanqueca_frigideira_8
+  - first:
+      213: -1376189650902821618
+    second: virarpanqueca_frigideira_9
+  - first:
+      213: -3132039771570032458
+    second: virarpanqueca_frigideira_10
+  - first:
+      213: 6231595945971534791
+    second: virarpanqueca_frigideira_11
+  - first:
+      213: -3721766099154320746
+    second: virarpanqueca_frigideira_12
+  - first:
+      213: -7844904377127128652
+    second: virarpanqueca_frigideira_13
+  - first:
+      213: -1132212515891005633
+    second: virarpanqueca_frigideira_14
+  - first:
+      213: 552505704883449035
+    second: virarpanqueca_frigideira_15
+  - first:
+      213: -787919498533015814
+    second: virarpanqueca_frigideira_16
+  - first:
+      213: 6918046269922945585
+    second: virarpanqueca_frigideira_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_0
+      rect:
+        serializedVersion: 2
+        x: 4526
+        y: 413
+        width: 794
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48af0ec5a39d0a40800000000000000
+      internalID: 5336083473839925326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_6
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 320
+        width: 815
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080fec39e050f2810800000000000000
+      internalID: 1742617140983165056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_7
+      rect:
+        serializedVersion: 2
+        x: 2588
+        y: 377
+        width: 809
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782e3932a3b907520800000000000000
+      internalID: 2697826850802229895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_8
+      rect:
+        serializedVersion: 2
+        x: 6428
+        y: 377
+        width: 809
+        height: 493
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46de843e802f38030800000000000000
+      internalID: 3495903855756504420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_9
+      rect:
+        serializedVersion: 2
+        x: 8354
+        y: 320
+        width: 815
+        height: 550
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e055e5acdcac6ece0800000000000000
+      internalID: -1376189650902821618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_10
+      rect:
+        serializedVersion: 2
+        x: 10274
+        y: 320
+        width: 815
+        height: 482
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b03c290c62c884d0800000000000000
+      internalID: -3132039771570032458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_11
+      rect:
+        serializedVersion: 2
+        x: 12194
+        y: 320
+        width: 815
+        height: 497
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbc5671f731b7650800000000000000
+      internalID: 6231595945971534791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_12
+      rect:
+        serializedVersion: 2
+        x: 14114
+        y: 320
+        width: 815
+        height: 464
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692c0da9371a95cc0800000000000000
+      internalID: -3721766099154320746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_13
+      rect:
+        serializedVersion: 2
+        x: 16034
+        y: 320
+        width: 815
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b13e68780d412390800000000000000
+      internalID: -7844904377127128652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_14
+      rect:
+        serializedVersion: 2
+        x: 17954
+        y: 320
+        width: 815
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37b01c27b29940f0800000000000000
+      internalID: -1132212515891005633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_15
+      rect:
+        serializedVersion: 2
+        x: 19874
+        y: 320
+        width: 815
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc64f3e205eaa700800000000000000
+      internalID: 552505704883449035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_16
+      rect:
+        serializedVersion: 2
+        x: 21794
+        y: 320
+        width: 815
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afee552046fb015f0800000000000000
+      internalID: -787919498533015814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_frigideira_17
+      rect:
+        serializedVersion: 2
+        x: 23714
+        y: 320
+        width: 815
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a297add66d10060800000000000000
+      internalID: 6918046269922945585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 02bfaa56f656173499c354bb6aedfbe3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      virarpanqueca_frigideira_0: 5336083473839925326
+      virarpanqueca_frigideira_1: -7781413126406254388
+      virarpanqueca_frigideira_10: -3132039771570032458
+      virarpanqueca_frigideira_11: 6231595945971534791
+      virarpanqueca_frigideira_12: -3721766099154320746
+      virarpanqueca_frigideira_13: -7844904377127128652
+      virarpanqueca_frigideira_14: -1132212515891005633
+      virarpanqueca_frigideira_15: 552505704883449035
+      virarpanqueca_frigideira_16: -787919498533015814
+      virarpanqueca_frigideira_17: 6918046269922945585
+      virarpanqueca_frigideira_2: 7354364818474437509
+      virarpanqueca_frigideira_3: -812245634132808366
+      virarpanqueca_frigideira_4: -6040068682648332145
+      virarpanqueca_frigideira_5: 428517152028809029
+      virarpanqueca_frigideira_6: 1742617140983165056
+      virarpanqueca_frigideira_7: 2697826850802229895
+      virarpanqueca_frigideira_8: 3495903855756504420
+      virarpanqueca_frigideira_9: -1376189650902821618
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

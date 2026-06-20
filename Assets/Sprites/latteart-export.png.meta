@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: def130b0cf2337940a7e5e04295d5c0d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8025391174920581917
+    second: latteart-export_0
+  - first:
+      213: 373454661215486607
+    second: latteart-export_1
+  - first:
+      213: 2840187982435726803
+    second: latteart-export_2
+  - first:
+      213: -7027429525022905452
+    second: latteart-export_3
+  - first:
+      213: -2321922771296056135
+    second: latteart-export_4
+  - first:
+      213: 9063198557777439650
+    second: latteart-export_5
+  - first:
+      213: -7727496065476029968
+    second: latteart-export_6
+  - first:
+      213: 6948432621581138850
+    second: latteart-export_7
+  - first:
+      213: 7545575688784181922
+    second: latteart-export_8
+  - first:
+      213: -915103248048153747
+    second: latteart-export_9
+  - first:
+      213: -9098229820929889252
+    second: latteart-export_10
+  - first:
+      213: -5409309818093649760
+    second: latteart-export_11
+  - first:
+      213: -6251965782446900271
+    second: latteart-export_12
+  - first:
+      213: -9017433226116791618
+    second: latteart-export_13
+  - first:
+      213: 3093650080068097068
+    second: latteart-export_14
+  - first:
+      213: 267902218965366610
+    second: latteart-export_15
+  - first:
+      213: -8395954842738747745
+    second: latteart-export_16
+  - first:
+      213: 903409861115447351
+    second: latteart-export_17
+  - first:
+      213: -421700083071685652
+    second: latteart-export_18
+  - first:
+      213: -8193809986523105170
+    second: latteart-export_19
+  - first:
+      213: 2663768420063406057
+    second: latteart-export_20
+  - first:
+      213: 3685547585529469641
+    second: latteart-export_21
+  - first:
+      213: 863274098706303802
+    second: latteart-export_22
+  - first:
+      213: 6363891552659282910
+    second: latteart-export_23
+  - first:
+      213: 3437825888030477702
+    second: latteart-export_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: latteart-export_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1332b4d0caef5f60800000000000000
+      internalID: 8025391174920581917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_1
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8286752907ce2500800000000000000
+      internalID: 373454661215486607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_2
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d53a6c0cef5a6720800000000000000
+      internalID: 2840187982435726803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_3
+      rect:
+        serializedVersion: 2
+        x: 2561
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49beae4741e897e90800000000000000
+      internalID: -7027429525022905452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_4
+      rect:
+        serializedVersion: 2
+        x: 3902
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc0205aa8fd6cfd0800000000000000
+      internalID: -2321922771296056135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_5
+      rect:
+        serializedVersion: 2
+        x: 4481
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab2825c113f6cd70800000000000000
+      internalID: 9063198557777439650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_6
+      rect:
+        serializedVersion: 2
+        x: 5822
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1921e354b62c490800000000000000
+      internalID: -7727496065476029968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_7
+      rect:
+        serializedVersion: 2
+        x: 6401
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab741ba7aacd6060800000000000000
+      internalID: 6948432621581138850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_8
+      rect:
+        serializedVersion: 2
+        x: 7742
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aafdcb5c1547b860800000000000000
+      internalID: 7545575688784181922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_9
+      rect:
+        serializedVersion: 2
+        x: 8321
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b984fb176ec43f0800000000000000
+      internalID: -915103248048153747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_10
+      rect:
+        serializedVersion: 2
+        x: 9662
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cab9eae289cb180800000000000000
+      internalID: -9098229820929889252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_11
+      rect:
+        serializedVersion: 2
+        x: 10241
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0ce7451654ee4b0800000000000000
+      internalID: -5409309818093649760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_12
+      rect:
+        serializedVersion: 2
+        x: 11582
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbfa55ce3e8c39a0800000000000000
+      internalID: -6251965782446900271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_13
+      rect:
+        serializedVersion: 2
+        x: 12161
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2018bd144abd280800000000000000
+      internalID: -9017433226116791618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_14
+      rect:
+        serializedVersion: 2
+        x: 13502
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2451d16b5adeea20800000000000000
+      internalID: 3093650080068097068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_15
+      rect:
+        serializedVersion: 2
+        x: 14081
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25738f316a7c7b300800000000000000
+      internalID: 267902218965366610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_16
+      rect:
+        serializedVersion: 2
+        x: 15422
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f961650ed839b7b80800000000000000
+      internalID: -8395954842738747745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_17
+      rect:
+        serializedVersion: 2
+        x: 16001
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7380f527b7e898c00800000000000000
+      internalID: 903409861115447351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_18
+      rect:
+        serializedVersion: 2
+        x: 17342
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb62ca3202d52af0800000000000000
+      internalID: -421700083071685652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_19
+      rect:
+        serializedVersion: 2
+        x: 17921
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68fd3cda3db94e80800000000000000
+      internalID: -8193809986523105170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_20
+      rect:
+        serializedVersion: 2
+        x: 19262
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e768c9c34b97f420800000000000000
+      internalID: 2663768420063406057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_21
+      rect:
+        serializedVersion: 2
+        x: 19841
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca584e8002b52330800000000000000
+      internalID: 3685547585529469641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_22
+      rect:
+        serializedVersion: 2
+        x: 21182
+        y: 458
+        width: 494
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b4f2d0837fafb00800000000000000
+      internalID: 863274098706303802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_23
+      rect:
+        serializedVersion: 2
+        x: 21761
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb9d5956a5115850800000000000000
+      internalID: 6363891552659282910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: latteart-export_24
+      rect:
+        serializedVersion: 2
+        x: 23681
+        y: 155
+        width: 1061
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dc2b74e6c95bf20800000000000000
+      internalID: 3437825888030477702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      latteart-export_0: 8025391174920581917
+      latteart-export_1: 373454661215486607
+      latteart-export_10: -9098229820929889252
+      latteart-export_11: -5409309818093649760
+      latteart-export_12: -6251965782446900271
+      latteart-export_13: -9017433226116791618
+      latteart-export_14: 3093650080068097068
+      latteart-export_15: 267902218965366610
+      latteart-export_16: -8395954842738747745
+      latteart-export_17: 903409861115447351
+      latteart-export_18: -421700083071685652
+      latteart-export_19: -8193809986523105170
+      latteart-export_2: 2840187982435726803
+      latteart-export_20: 2663768420063406057
+      latteart-export_21: 3685547585529469641
+      latteart-export_22: 863274098706303802
+      latteart-export_23: 6363891552659282910
+      latteart-export_24: 3437825888030477702
+      latteart-export_3: -7027429525022905452
+      latteart-export_4: -2321922771296056135
+      latteart-export_5: 9063198557777439650
+      latteart-export_6: -7727496065476029968
+      latteart-export_7: 6948432621581138850
+      latteart-export_8: 7545575688784181922
+      latteart-export_9: -915103248048153747
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

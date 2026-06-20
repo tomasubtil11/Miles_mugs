@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 289ac83a8d18dc84eb6f509357b39cc7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5824387807350094967
+    second: virarpanqueca_fundo_0
+  - first:
+      213: -8786494351616315346
+    second: virarpanqueca_fundo_1
+  - first:
+      213: 3216857678847707167
+    second: virarpanqueca_fundo_2
+  - first:
+      213: -5398153512633244335
+    second: virarpanqueca_fundo_3
+  - first:
+      213: -1019551403694643102
+    second: virarpanqueca_fundo_4
+  - first:
+      213: 7605623944471705017
+    second: virarpanqueca_fundo_5
+  - first:
+      213: -2528182195561646192
+    second: virarpanqueca_fundo_6
+  - first:
+      213: -130026207330941878
+    second: virarpanqueca_fundo_7
+  - first:
+      213: 6473202175460401153
+    second: virarpanqueca_fundo_8
+  - first:
+      213: -8765619730448031502
+    second: virarpanqueca_fundo_9
+  - first:
+      213: -6661454306279467133
+    second: virarpanqueca_fundo_10
+  - first:
+      213: -6845507410815814716
+    second: virarpanqueca_fundo_11
+  - first:
+      213: 8654425434009454254
+    second: virarpanqueca_fundo_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_0
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cf7331ad164d050800000000000000
+      internalID: 5824387807350094967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_1
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20fee6a0f9101680800000000000000
+      internalID: -8786494351616315346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_2
+      rect:
+        serializedVersion: 2
+        x: 4088
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1884b8e30394ac20800000000000000
+      internalID: 3216857678847707167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_3
+      rect:
+        serializedVersion: 2
+        x: 6008
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155e77c1bf7e515b0800000000000000
+      internalID: -5398153512633244335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_4
+      rect:
+        serializedVersion: 2
+        x: 7928
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268a7807663d9d1f0800000000000000
+      internalID: -1019551403694643102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_5
+      rect:
+        serializedVersion: 2
+        x: 9848
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5f0716eaa9c8960800000000000000
+      internalID: 7605623944471705017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_6
+      rect:
+        serializedVersion: 2
+        x: 11768
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097b41220b71aecd0800000000000000
+      internalID: -2528182195561646192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_7
+      rect:
+        serializedVersion: 2
+        x: 13688
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a444c847add023ef0800000000000000
+      internalID: -130026207330941878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_8
+      rect:
+        serializedVersion: 2
+        x: 15608
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1006a93051f65d950800000000000000
+      internalID: 6473202175460401153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_9
+      rect:
+        serializedVersion: 2
+        x: 17528
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f06d722c434a5680800000000000000
+      internalID: -8765619730448031502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_10
+      rect:
+        serializedVersion: 2
+        x: 19448
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38757b23a92cd83a0800000000000000
+      internalID: -6661454306279467133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_11
+      rect:
+        serializedVersion: 2
+        x: 21368
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3f407674fdff0a0800000000000000
+      internalID: -6845507410815814716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: virarpanqueca_fundo_12
+      rect:
+        serializedVersion: 2
+        x: 23288
+        y: 107
+        width: 1436
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea64d314412ba1870800000000000000
+      internalID: 8654425434009454254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      virarpanqueca_fundo_0: 5824387807350094967
+      virarpanqueca_fundo_1: -8786494351616315346
+      virarpanqueca_fundo_10: -6661454306279467133
+      virarpanqueca_fundo_11: -6845507410815814716
+      virarpanqueca_fundo_12: 8654425434009454254
+      virarpanqueca_fundo_2: 3216857678847707167
+      virarpanqueca_fundo_3: -5398153512633244335
+      virarpanqueca_fundo_4: -1019551403694643102
+      virarpanqueca_fundo_5: 7605623944471705017
+      virarpanqueca_fundo_6: -2528182195561646192
+      virarpanqueca_fundo_7: -130026207330941878
+      virarpanqueca_fundo_8: 6473202175460401153
+      virarpanqueca_fundo_9: -8765619730448031502
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

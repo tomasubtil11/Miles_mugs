@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Arnold_1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Arnold
+  retrato: {fileID: 6928878333562522052, guid: 25fd0e92f3b9a56489abe8f7d66049c6, type: 3}
+  voz: {fileID: 8300000, guid: fc600d3de70cdfd40840f5b834c675c6, type: 3}
+  linhas:
+  - falante: 1
+    texto: So. You're the niece.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That sounds like you've already judged me.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I'm still deciding.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Generous.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Your uncles ran this place for years. People knew them.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I know. That's part of why I came.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: From the city, right?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Yes.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Hm. City people usually miss noise when it gets too quiet here.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I thought I would. But the quiet feels... different.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Different good or different scary?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: A bit of both.
+      resposta:
+      - falante: 0
+        texto: A bit of both.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Sensible answer. Annoying, but sensible.
+        expressao: {fileID: 0}
+    - textoOpcao: Mostly scary, honestly.
+      resposta:
+      - falante: 0
+        texto: Mostly scary, honestly.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Good. Means you're paying attention.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: Did you know my uncles well?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Well enough to know they'd laugh seeing you try to act brave.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: That obvious?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Painfully.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

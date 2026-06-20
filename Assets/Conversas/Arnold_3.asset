@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Arnold_3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Arnold
+  retrato: {fileID: 6928878333562522052, guid: 25fd0e92f3b9a56489abe8f7d66049c6, type: 3}
+  voz: {fileID: 8300000, guid: fc600d3de70cdfd40840f5b834c675c6, type: 3}
+  linhas:
+  - falante: 1
+    texto: You're still here.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Good morning to you too.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Thought the countryside might scare you off.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: It tried.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: The silence?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: The silence. The slow mornings. Knowing everyone notices everything.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: That's village life. Privacy died here before I was born.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: In the city, nobody cared what I did.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: And you liked that?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: I thought I did.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Hm.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: There it is again.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Maybe being noticed isn't always bad.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: I think I'm starting to like it.
+      resposta:
+      - falante: 0
+        texto: I think I'm starting to like it.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Careful. That's how places keep you.
+        expressao: {fileID: 0}
+    - textoOpcao: It still feels strange.
+      resposta:
+      - falante: 0
+        texto: It still feels strange.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Most good things do at first.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: Was that almost comforting?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: No.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: It was.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Don't ruin it.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

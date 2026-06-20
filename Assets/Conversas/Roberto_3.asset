@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Roberto_3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Roberto
+  retrato: {fileID: -3510852978575195915, guid: 582a218a1fce9e0408e5cde8360f27b0, type: 3}
+  voz: {fileID: 8300000, guid: c51ca58ad5bc2154c93d72eaa6155a8c, type: 3}
+  linhas:
+  - falante: 1
+    texto: Millie, I have news.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Good news or Roberto news?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Those are the same thing, usually.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Bold claim.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I found a dog in my truck.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Found?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I left for five minutes. Came back. Dog in the passenger seat. Judging
+      me.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: What did you do?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Negotiated.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: With the dog?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: He had strong eyes.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Obviously.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Road life is lonely. Maybe he noticed.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: Maybe he chose you.
+      resposta:
+      - falante: 0
+        texto: Maybe he chose you.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: That is beautiful and inconvenient.
+        expressao: {fileID: 0}
+    - textoOpcao: Maybe he just liked your truck.
+      resposta:
+      - falante: 0
+        texto: Maybe he just liked your truck.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Understandable. It has character.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: Are you keeping him?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: If nobody claims him.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Name?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Don Pancho.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: You already named him.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Emotionally, yes.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

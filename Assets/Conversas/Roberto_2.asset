@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbd42beb8d80747bf5ee7a16997ca1, type: 3}
+  m_Name: Roberto_2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoData
+  nomePersonagem: Roberto
+  retrato: {fileID: -3510852978575195915, guid: 582a218a1fce9e0408e5cde8360f27b0, type: 3}
+  voz: {fileID: 8300000, guid: c51ca58ad5bc2154c93d72eaa6155a8c, type: 3}
+  linhas:
+  - falante: 1
+    texto: "R\xF3bert\xF3 has returned."
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Referring to yourself in third person now?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Only when the entrance deserves drama.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Naturally.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: I passed three villages today. In one, a goat blocked the road like it
+      owned property.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Maybe it did.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: That goat had authority. I respected it.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Country life has been full of surprises.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: You miss the city?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Sometimes. Mostly the convenience.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Ah, yes. The sacred city ritual of having five shops open at midnight
+      for no good reason.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Exactly.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: 
+    expressao: {fileID: 0}
+    opcoes:
+    - textoOpcao: But here people actually talk to each other.
+      resposta:
+      - falante: 0
+        texto: But here people actually talk to each other.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: Dangerous. Soon they will know your favorite weather.
+        expressao: {fileID: 0}
+    - textoOpcao: Here everything takes longer.
+      resposta:
+      - falante: 0
+        texto: Here everything takes longer.
+        expressao: {fileID: 0}
+      - falante: 1
+        texto: That can be good. Fast lives make tired hearts.
+        expressao: {fileID: 0}
+  - falante: 0
+    texto: You sound like you've been on the road too long.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Absolutely. My truck knows my secrets.
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 0
+    texto: Should I be concerned?
+    expressao: {fileID: 0}
+    opcoes: []
+  - falante: 1
+    texto: Only if it starts talking back.
+    expressao: {fileID: 0}
+    opcoes: []
+  repetivel: 1

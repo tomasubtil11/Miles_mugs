@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5f23920f692ad94dbfd0e2389b6a47b, type: 3}
+  m_Name: Balcao bom
+  m_EditorClassIdentifier: Assembly-CSharp::ItemLoja
+  id: balcao_tier2
+  nome: Balcao de luxo
+  descricao: 
+  icone: {fileID: 188657444030797324, guid: 4abec6d6daead6540898d4c1fec85cbc, type: 3}
+  preco: 600
+  categoria: 0
+  prerequisito: {fileID: 11400000, guid: 52220933bb9d49643849b9d648e65951, type: 2}
+  prefabAplicar: {fileID: 0}
